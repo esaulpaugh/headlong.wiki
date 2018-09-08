@@ -1,12 +1,12 @@
 ### Description
 
-Canonicalizes and parses function signatures, encodes and decodes contract ABI calls. Offers detailed error messages for illegal signature syntax and for non-matching arguments. Supports up to 255-dimensional arrays (same as Java) and arbitrarily nested tuples.
+Canonicalizes and parses function signatures, encodes and decodes contract ABI calls. Offers detailed error messages for illegal signature syntax and non-matching arguments. Supports up to 255-dimensional arrays (same as Java) and arbitrarily nested tuples (tested to depth of 2000).
 
 Before encoding, the output length is calculated so that a buffer of the correct length can be allocated. Encoding is done strictly left-to-right (no backtracking to insert offsets).
 
 During decode, dynamic element offsets are read but their values are not necessary to complete the process as decoding is done strictly left-to-right.
 
-### Usage:    
+### Usage
 
     Function f = new Function("f(uint,uint32[],bytes10,bytes)");
     Tuple args = new Tuple(BigInteger.valueOf(0x123), new int[] { 0x456, 0x789 }, "1234567890".getBytes(UTF_8), "Hello, world!".getBytes(UTF_8));
