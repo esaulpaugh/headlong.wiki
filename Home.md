@@ -1,6 +1,6 @@
 headlong contains two codecs:
 
-[Contract ABI Codec](https://github.com/esaulpaugh/headlong/wiki/Contract-ABI-Codec)
+[Contract ABI Codec](https://github.com/esaulpaugh/headlong/wiki/Contract-ABI)
 
 [Recursive Length Prefix Codec](https://github.com/esaulpaugh/headlong/wiki/Recursive-Length-Prefix)
 
