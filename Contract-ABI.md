@@ -1,3 +1,5 @@
+## Contract ABI Codec
+
 ### Description
 
 Canonicalizes and parses function signatures, encodes and decodes contract ABI calls. Offers detailed error messages for illegal signature syntax and non-matching arguments. Supports up to 255-dimensional arrays (same as Java) and arbitrarily nested tuples (tested to depth of 2000).
