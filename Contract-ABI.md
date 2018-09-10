@@ -2,17 +2,17 @@
 
 ### Description
 
-Canonicalizes and parses function signatures, encodes and decodes contract ABI calls. Offers detailed error messages for illegal signature syntax and non-matching arguments. Supports up to 255-dimensional arrays (same as Java) and arbitrarily nested tuples (tested to depth of 2000).
+Canonicalizes and parses function signatures, encodes and decodes contract ABI calls. Offers detailed error messages for illegal signature syntax and non-matching arguments. Supports Java base types of Integer, Long, BigInteger, BigDecimal, Boolean, byte[], String, and a custom Tuple type. Supports up to 255-dimensional arrays (same as Java) and arbitrarily nested tuples (tested to depth of 2000). Can handle roughly 250,000 call encodes or decodes per second single-threaded on a laptop.
 
 ### Usage
 
     Function f = new Function("baz(uint32,bool)");
-    ByteBuffer buffer = f.encodeCall(69L, true);
-        
-    System.out.println("0x" + Function.hex(buffer.array()));
-    System.out.println("formatted:\n" + Function.format(buffer.array()));
-        
-    Tuple decoded = f.decodeCall((ByteBuffer) buffer.flip());
+    ByteBuffer one = f.encodeCall(69L, true);
+    ByteBuffer two = f.encodeCall(new Tuple(69L, true));
+    System.out.println(Function.hex(one.array()));
+    System.out.println(Function.format(two.array()));
+
+    Tuple decoded = f.decodeCall((ByteBuffer) one.flip());
     System.out.println(decoded.equals(new Tuple(69L, true)));
 
 ### Tests
