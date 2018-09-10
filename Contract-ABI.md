@@ -26,3 +26,11 @@ Before encoding, the output length is calculated so that a buffer of the correct
 During decode, dynamic element offsets are read but their values are not necessary to complete the process as decoding is done strictly left-to-right.
 
 A limited number of reflective calls are used to support the decoding of multidimensional arrays whose types are known only at runtime.
+
+### Build
+
+    implementation group: 'com.esaulpaugh',
+            name: 'headlong',
+            version: '1.0-SNAPSHOT'
+
+Relies on `com.madgag.spongycastle:core:1.58.0.0` for hex encoding
