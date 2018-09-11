@@ -1,6 +1,6 @@
 ### Build
 
-Clone the project and install to your local maven repository using the gradle task `publishToMavenLocal` or `mvn install`. Then you can use one of these:
+Clone the project and install to your local maven repository using `gradle publishToMavenLocal` or `mvn install`. Then you can use one of these:
 
     implementation group: 'com.esaulpaugh',
             name: 'headlong',
@@ -14,7 +14,7 @@ Clone the project and install to your local maven repository using the gradle ta
 
 Alternatively:
 
-* Run the `jar` task which outputs /build/libs/headlong-1.0-SNAPSHOT.jar
+* Run `gradle jar` which outputs /build/libs/headlong-1.0-SNAPSHOT.jar
 * Or use `mvn package` which outputs /target/headlong-1.0-SNAPSHOT.jar
 * Or include the project as a source library
 
