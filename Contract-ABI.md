@@ -29,8 +29,4 @@ A limited number of reflective calls are used to support the decoding of multidi
 
 ### Build
 
-    implementation group: 'com.esaulpaugh',
-            name: 'headlong',
-            version: '1.0-SNAPSHOT'
-
-Relies on `com.madgag.spongycastle:core:1.58.0.0` for hex encoding
+Refer to https://github.com/esaulpaugh/headlong/wiki/Build
