@@ -14,10 +14,8 @@ Clone the project and install to your local maven repository using `gradle publi
 
 Alternatively:
 
-* Run `gradle jar` which outputs /build/libs/headlong-1.0-SNAPSHOT.jar
-* Or use `mvn package` which outputs /target/headlong-1.0-SNAPSHOT.jar
-* Or include the project as a source library
+* Run `gradle build` or `gradle jar` which output to /build/libs
+* Use `mvn package` which outputs to /target
+* Add headlong as a project dependency
 
-Tests may take about 5 minutes to run.
-
-Relies on `com.madgag.spongycastle:core:1.58.0.0` for hex encoding
+Tests may take about 5 minutes to run. Test packages require junit. Otherwise headlong has no dependencies.
