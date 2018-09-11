@@ -14,9 +14,9 @@ Clone the project and install to your local maven repository using the gradle ta
 
 Alternatively:
 
-Run the `jar` task which outputs /build/libs/headlong-1.0-SNAPSHOT.jar
-Use `mvn package` which outputs /target/headlong-1.0-SNAPSHOT.jar
-Include the project as a source library.
+* Run the `jar` task which outputs /build/libs/headlong-1.0-SNAPSHOT.jar
+* Or use `mvn package` which outputs /target/headlong-1.0-SNAPSHOT.jar
+* Or include the project as a source library
 
 Tests may take about 5 minutes to run.
 
