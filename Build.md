@@ -1,6 +1,6 @@
 ### Build
 
-Clone the project and run the gradle task `publishToMavenLocal`. Then you can use one of these:
+Clone the project and install to your local maven repository using the gradle task `publishToMavenLocal` or `mvn install`. Then you can use one of these:
 
     implementation group: 'com.esaulpaugh',
             name: 'headlong',
@@ -12,6 +12,12 @@ Clone the project and run the gradle task `publishToMavenLocal`. Then you can us
         <version>1.0-SNAPSHOT</version>
     </dependency>
 
-Alternatively run the `jar` task which outputs headlong/build/libs/headlong-1.0-SNAPSHOT.jar or include the project as a source library.
+Alternatively:
+
+Run the `jar` task which outputs /build/libs/headlong-1.0-SNAPSHOT.jar
+Use `mvn package` which outputs /target/headlong-1.0-SNAPSHOT.jar
+Include the project as a source library.
+
+Tests may take about 5 minutes to run.
 
 Relies on `com.madgag.spongycastle:core:1.58.0.0` for hex encoding
