@@ -2,7 +2,9 @@
 
 ### Description
 
-Canonicalizes and parses function signatures, encodes and decodes contract ABI calls. Offers detailed error messages for illegal signature syntax and non-matching arguments. Supports Java base types of `Integer`, `int[]`, `Long`, `long[]`, `BigInteger`, `BigDecimal`, `Boolean`, `boolean[]`, `String`, `byte[]`, and a custom `Tuple` type. Supports up to 255-dimensional arrays (same as Java) and arbitrarily nested tuples (tested to depth of 2000). Can handle roughly 250,000 function call encodes or decodes per second, single-threaded on a laptop.
+Canonicalizes and parses function signatures, encodes and decodes contract ABI calls. Offers detailed error messages for illegal signature syntax and non-matching arguments.
+
+Supports Java types of `Integer`, `int[]`, `Long`, `long[]`, `BigInteger`, `BigDecimal`, `Boolean`, `boolean[]`, `String`, `byte[]`, a custom `Tuple` type, and arrays of any of these. Arrays can have up to 255 dimensions (max allowed by Java) and tuples can be arbitrarily nested (tested to depth of 2000). Can handle roughly 225,000 function call encodes or decodes per second, single-threaded on a laptop.
 
 ### Usage
 
