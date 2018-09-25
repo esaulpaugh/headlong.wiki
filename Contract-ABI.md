@@ -21,7 +21,7 @@ Supports Java types of `Integer`, `int[]`, `Long`, `long[]`, `BigInteger`, `BigD
 
 MonteCarloTest generates a random function signature, parses it, generates random matching arguments, encodes and decodes a function call, and tests for equality. Done N times successively. Randomness is derived from an inital seed, and is fully replayable. Customizable parameters for maximum tuple/array depth/length are used to constrain memory usage and running time.
 
-### More Details
+### Implementation Details
 
 Before encoding, the output length is calculated so that a buffer of the correct length can be allocated. Encoding is done strictly left-to-right (no backtracking to insert offsets).
 
