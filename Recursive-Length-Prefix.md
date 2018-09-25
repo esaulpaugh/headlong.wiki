@@ -1,8 +1,6 @@
 ## RLP Codec
 
-An ultra-fast Recursive Length Prefix library in Java for use on the Ethereum network (see https://github.com/ethereum/wiki/wiki/RLP). Highly optimized to avoid unnecessary loops, branches, and array copies. Where possible, a switch statement is used in lieu of a series of ifs (DataType.java). Loops of a known finite length are unrolled. Some loops are replaced with switch statements whose cases fall through (RLPIntegers.java).
-
-When decoding, the source array is retained throughout and is shared by all items. The first time an item's data (payload) bytes are read is when the caller specifically demands that item's data.
+An ultra-fast Recursive Length Prefix library in Java for use on the Ethereum network (see https://github.com/ethereum/wiki/wiki/RLP). Highly optimized to avoid unnecessary loops, branches, and array copies.
 
 Example usage:
 
@@ -78,3 +76,8 @@ Object notation and parser for debugging:
     byte[] rlp3 = RLPEncoder.encodeSequentially(rlp2Objects);
     System.out.println(Strings.encode(rlp3, HEX)); // "8363617420c2c00900"
    
+### Implementation Details
+
+Where possible, a switch statement is used in lieu of a series of ifs (DataType.java). Loops of a known finite length are unrolled. Some loops are replaced with switch statements whose cases fall through (RLPIntegers.java).
+
+When decoding, the source array is retained throughout and is shared by all items. The first time an item's data (payload) bytes are read is when the caller specifically demands that item's data.
