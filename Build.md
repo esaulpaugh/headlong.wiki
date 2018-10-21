@@ -18,4 +18,4 @@ Alternatively:
 * Use `mvn package` which outputs to /target
 * Add headlong as a project dependency
 
-Tests may take about 5 minutes to run. Test packages require junit. Otherwise headlong has no dependencies.
+Tests may take about 5 minutes to run. Test packages require junit. Otherwise headlong has no dependencies. Size is ~103 KB as of 10/20/18
