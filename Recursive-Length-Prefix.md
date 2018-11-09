@@ -5,7 +5,7 @@ An ultra-fast Recursive Length Prefix library in Java for use on the Ethereum ne
 Example usage:
 
     public Student(byte[] rlp, int index) throws DecodeException {
-        SequenceIterator iter = RLP_STRICT.sequenceIterator(rlp, index);
+        RLPDecoder.SequenceIterator iter = RLP_STRICT.sequenceIterator(rlp, index);
 
         this.name = iter.next().asString(UTF_8);
         this.gpa = iter.next().asFloat();
