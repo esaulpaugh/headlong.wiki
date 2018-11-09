@@ -5,6 +5,56 @@ An ultra-fast Recursive Length Prefix library in Java for use on the Ethereum ne
 Example usage:
 
     public Student(byte[] rlp, int index) throws DecodeException {
+        RLPList rlpList = (RLPList) RLP_STRICT.wrap(rlp, index);
+        Iterator<RLPItem> iter = rlpList.elements(RLP_STRICT).iterator();
+
+        this.name = iter.next().asString(UTF_8);
+        this.gpa = iter.next().asFloat();
+        this.publicKey = iter.next().asBigInt();
+        this.balance = new BigDecimal(iter.next().asBigInt(), iter.next().asInt());
+    }
+
+    @Override
+    public Object[] toObjectArray() {
+        return new Object[] {
+            Strings.decode(name, UTF_8),
+            FloatingPoint.toBytes(gpa),
+            publicKey.toByteArray(),
+            balance.unscaledValue().toByteArray(),
+            Integers.toBytes(balance.scale())
+        };
+    }
+    
+    @Override
+    public byte[] toRLP() {
+        return RLPEncoder.encodeAsList(toObjectArray());
+    }
+
+Alternative style:
+
+    public class StudentRLPAdapter implements RLPAdapter<Student> {
+
+        @Override
+        public Student decode(byte[] rlp, int index) throws DecodeException {
+            RLPList rlpList = (RLPList) RLP_STRICT.wrap(rlp, index);
+            List<RLPItem> elements = rlpList.elements(RLP_STRICT);
+            return new Student(
+                    elements.get(0).asString(UTF_8),
+                    elements.get(1).asFloat(),
+                    elements.get(2).asBigInt(),
+                    new BigDecimal(elements.get(3).asBigInt(), elements.get(4).asInt())
+            );
+        }
+        
+        @Override
+        public byte[] encode(Student student) {
+            return RLPEncoder.encodeAsList(student.toObjectArray());
+        }
+    }
+    
+Second alternative style:
+
+    public Student(byte[] rlp, int index) throws DecodeException {
         RLPItem item = RLP_STRICT.wrap(rlp, index);
         this.name = item.asString(UTF_8);
         item = RLP_STRICT.wrap(rlp, item.endIndex);
@@ -31,28 +81,6 @@ Example usage:
     @Override
     public byte[] toRLP() {
         return RLPEncoder.encodeSequentially(toObjectArray());
-    }
-    
-Alternative style:
-
-    public class StudentRLPAdapter implements RLPAdapter<Student> {
-
-        @Override
-        public Student decode(byte[] rlp, int index) throws DecodeException {
-            RLPList rlpList = (RLPList) RLP_STRICT.wrap(rlp, index);
-            List<RLPItem> elements = rlpList.elements(RLP_STRICT);
-            return new Student(
-                    elements.get(0).asString(UTF_8),
-                    elements.get(1).asFloat(),
-                    elements.get(2).asBigInt(),
-                    new BigDecimal(elements.get(3).asBigInt(), elements.get(4).asInt())
-            );
-        }
-        
-        @Override
-        public byte[] encode(Student student) {
-            return RLPEncoder.encodeAsList(student.toObjectArray());
-        }
     }
     
 Features support for integers (including negative), floating point numbers, chars, and booleans, as well as Strings, byte arrays, Object arrays, and Iterable\<Object\>.
