@@ -29,6 +29,8 @@ Example usage:
         return RLPEncoder.encodeSequentially(toObjectArray());
     }
 
+See also: `RLPList.Iterator`, `RLPEncoder.encodeAsList`
+
 Alternative style:
 
     public class StudentRLPAdapter implements RLPAdapter<Student> {
