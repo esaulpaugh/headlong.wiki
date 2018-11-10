@@ -69,17 +69,6 @@ Second alternative style:
     }
     
     @Override
-    public Object[] toObjectArray() {
-        return new Object[] {
-            Strings.decode(name, UTF_8),
-            FloatingPoint.toBytes(gpa),
-            publicKey.toByteArray(),
-            balance.unscaledValue().toByteArray(),
-            Integers.toBytes(balance.scale())
-        };
-    }
-    
-    @Override
     public byte[] toRLP() {
         return RLPEncoder.encodeSequentially(toObjectArray());
     }
