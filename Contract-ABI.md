@@ -13,9 +13,10 @@ Supports Java types of `Integer`, `int[]`, `Long`, `long[]`, `BigInteger`, `BigD
     ByteBuffer one = f.encodeCall(argsTuple);
     ByteBuffer two = f.encodeCallForArgs(69L, true);
 
-    Tuple decoded = f.decodeCall((ByteBuffer) one.flip());
+    System.out.println(Function.formatABI(one.array()));
 
-    System.out.println(Function.formatABI(two.array()));
+    Tuple decoded = f.decodeCall((ByteBuffer) two.flip());
+
     System.out.println(decoded.equals(argsTuple));
 
 ### Tests
