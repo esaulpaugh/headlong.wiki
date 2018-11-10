@@ -9,13 +9,14 @@ Supports Java types of `Integer`, `int[]`, `Long`, `long[]`, `BigInteger`, `BigD
 ### Usage
 
     Function f = new Function("baz(uint32,bool)");
-    ByteBuffer one = f.encodeCall(69L, true);
-    ByteBuffer two = f.encodeCall(new Tuple(69L, true));
-    System.out.println(Function.hex(one.array()));
-    System.out.println(Function.format(two.array()));
+    Tuple argsTuple = new Tuple(69L, true);
+    ByteBuffer one = f.encodeCall(argsTuple);
+    ByteBuffer two = f.encodeCallForArgs(69L, true);
 
     Tuple decoded = f.decodeCall((ByteBuffer) one.flip());
-    System.out.println(decoded.equals(new Tuple(69L, true)));
+
+    System.out.println(Function.formatABI(two.array()));
+    System.out.println(decoded.equals(argsTuple));
 
 ### Tests
 
