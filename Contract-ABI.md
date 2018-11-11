@@ -25,7 +25,7 @@ MonteCarloTest generates a random function signature, parses it, generates rando
 
 ### Implementation Details
 
-Decoding operates in STRICT MODE by default (may be made lenient by uncommenting code in TupleType.decodeTails and ArrayType.decodeObjectArrayTails. See also https://github.com/ethereum/solidity/commit/3d1ca07e9b4b42355aa9be5db5c00048607986d1).
+Decoding operates in STRICT MODE by default (may be made lenient by modifying commented code in TupleType.decodeTails and ArrayType.decodeObjectArrayTails. See also https://github.com/ethereum/solidity/commit/3d1ca07e9b4b42355aa9be5db5c00048607986d1).
 
 Before encoding, the output length is calculated so that a buffer of the correct length can be allocated. Encoding is done strictly left-to-right (no backtracking to insert offsets).
 
