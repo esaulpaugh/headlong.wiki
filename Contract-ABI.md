@@ -21,7 +21,7 @@ Supports Java types of `Integer`, `int[]`, `Long`, `long[]`, `BigInteger`, `BigD
 
 ### Tests
 
-MonteCarloTest generates a random function signature, parses it, generates random matching arguments, encodes and decodes a function call, and tests for equality. Done N times successively. Randomness is derived from an inital seed, and is fully replayable. Customizable parameters for maximum tuple/array depth/length are used to constrain memory usage and running time.
+MonteCarloTest is basically a fuzzer that generates a random function signature, parses it, generates random *matching* arguments (no invalid data), encodes and decodes a function call, and tests for equality. Done N times successively. Randomness is derived from an inital seed, and is fully replayable. Customizable parameters for maximum tuple/array depth/length are used to constrain memory usage and running time.
 
 ### Implementation Details
 
