@@ -88,7 +88,7 @@ Object notation and parser for debugging:
           ""
         )
     */
-    List<Object> rlp2Objects = Parser.parse(notation);
+    List<Object> rlp2Objects = NotationParser.parse(notation);
     byte[] rlp3 = RLPEncoder.encodeSequentially(rlp2Objects);
     System.out.println(Strings.encode(rlp3, HEX)); // "8363617420c2c00900"
    
