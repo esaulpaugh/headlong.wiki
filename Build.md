@@ -2,9 +2,7 @@
 
 Clone the project and install to your local maven repository using `gradle publishToMavenLocal` or `mvn install`. Then you can use one of these:
 
-    implementation group: 'com.esaulpaugh',
-            name: 'headlong',
-            version: '1.0-SNAPSHOT'
+    implementation 'com.esaulpaugh:headlong:1.0-SNAPSHOT'
 
     <dependency>
         <groupId>com.esaulpaugh</groupId>
