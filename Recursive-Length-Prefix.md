@@ -4,8 +4,8 @@ An ultra-fast Recursive Length Prefix library in Java for use on the Ethereum ne
 
 Example usage:
 
-    public Student(byte[] rlp, int index) throws DecodeException {
-        RLPDecoder.SequenceIterator iter = RLP_STRICT.sequenceIterator(rlp, index);
+    public Student(byte[] rlp) throws DecodeException {
+        RLPDecoder.SequenceIterator iter = RLP_STRICT.sequenceIterator(rlp);
 
         this.name = iter.next().asString(UTF_8);
         this.gpa = iter.next().asFloat();
@@ -16,20 +16,18 @@ Example usage:
     @Override
     public Object[] toObjectArray() {
         return new Object[] {
-            Strings.decode(name, UTF_8),
-            FloatingPoint.toBytes(gpa),
-            publicKey.toByteArray(),
-            balance.unscaledValue().toByteArray(),
-            Integers.toBytes(balance.scale())
+                Strings.decode(name, UTF_8),
+                FloatingPoint.toBytes(gpa),
+                publicKey.toByteArray(),
+                balance.unscaledValue().toByteArray(),
+                Integers.toBytes(balance.scale())
         };
     }
-    
+
     @Override
     public byte[] toRLP() {
         return RLPEncoder.encodeSequentially(toObjectArray());
     }
-
-See also: `RLPList.Iterator`, `RLPEncoder.encodeAsList`
 
 Alternative style:
 
@@ -37,23 +35,23 @@ Alternative style:
 
         @Override
         public Student decode(byte[] rlp, int index) throws DecodeException {
-            RLPList rlpList = (RLPList) RLP_STRICT.wrap(rlp, index);
-            List<RLPItem> elements = rlpList.elements(RLP_STRICT);
-            return new Student(
-                    elements.get(0).asString(UTF_8),
-                    elements.get(1).asFloat(),
-                    elements.get(2).asBigInt(),
-                    new BigDecimal(elements.get(3).asBigInt(), elements.get(4).asInt())
+
+            RLPList.Iterator iter = RLP_STRICT.listIterator(rlp, index);
+
+            return new Student(iter.next().asString(UTF_8),
+                    iter.next().asFloat(),
+                    iter.next().asBigInt(),
+                    new BigDecimal(iter.next().asBigInt(), iter.next().asInt())
             );
         }
-        
+
         @Override
         public byte[] encode(Student student) {
             return RLPEncoder.encodeAsList(student.toObjectArray());
         }
     }
     
-Second alternative style:
+Using the low-level API:
 
     public Student(byte[] rlp, int index) throws DecodeException {
         RLPItem item = RLP_STRICT.wrap(rlp, index);
@@ -96,6 +94,4 @@ Object notation and parser for debugging:
    
 ### Implementation Details
 
-Where possible, a switch statement is used in lieu of a series of ifs (DataType.java). Loops of a known finite length are unrolled. Some loops are replaced with switch statements whose cases fall through (RLPIntegers.java).
-
-When decoding, the source array is retained throughout and is shared by all items. The first time an item's data (payload) bytes are read is when the caller specifically demands that item's data.
+Decoding of sub-items is done on-demand, not eagerly. The source array is retained throughout the decoding process and is shared by all items.
