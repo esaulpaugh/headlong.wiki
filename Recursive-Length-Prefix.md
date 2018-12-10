@@ -77,9 +77,9 @@ Decode tested with data up to 2,147,483,634 bytes in length (list of 2,147,483,6
 
 Object notation and parser for debugging:
 
-        byte[] rlp = FastHex.decode("8363617420c2c00900");
-        String notation = Notation.forEncoding(rlp).toString();
-        System.out.println(notation);
+    byte[] rlp = FastHex.decode("8363617420c2c00900");
+    String notation = Notation.forEncoding(rlp).toString();
+    System.out.println(notation);
     /*
         (
           "636174",
@@ -88,9 +88,9 @@ Object notation and parser for debugging:
           ""
         )
     */
-        List<Object> rlpObjects = NotationParser.parse(notation);
-        byte[] rlp2 = RLPEncoder.encodeSequentially(rlpObjects);
-        System.out.println(FastHex.encodeToString(rlp2)); // "8363617420c2c00900"
+    List<Object> rlpObjects = NotationParser.parse(notation);
+    byte[] rlp2 = RLPEncoder.encodeSequentially(rlpObjects);
+    System.out.println(FastHex.encodeToString(rlp2)); // "8363617420c2c00900"
    
 ### Implementation Details
 
