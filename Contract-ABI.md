@@ -9,16 +9,28 @@ Supports Java types of `Integer`, `int[]`, `Long`, `long[]`, `BigInteger`, `BigD
 ### Usage
 
 ```java
-Function f = new Function("baz(uint32,bool)");
-Tuple argsTuple = new Tuple(69L, true);
-ByteBuffer one = f.encodeCall(argsTuple);
-ByteBuffer two = f.encodeCallForArgs(69L, true);
+Function f = new Function("baz(uint32,bool)"); // canonicalizes and parses any signature automatically
+Tuple args = new Tuple(69L, true);
 
-System.out.println(Function.formatABI(one.array()));
+// Two equivalent styles:
+ByteBuffer one = f.encodeCall(args);
+ByteBuffer two = f.encodeCallWithArgs(69L, true);
+
+System.out.println(Function.formatCall(one.array())); // a multi-line hex representation
 
 Tuple decoded = f.decodeCall((ByteBuffer) two.flip());
 
-System.out.println(decoded.equals(argsTuple));
+System.out.println(decoded.equals(args));
+```
+
+```java
+TupleType tupleType = TupleType.parse("(int8,bytes1,uint16,string)");
+
+Tuple values = new Tuple(-1, new byte[] { 0x42 }, 0x2424, "Hello, world!");
+
+tupleType.validate(values);
+
+byte[] packed = tupleType.encodePacked(values);
 ```
 
 ### Tests
