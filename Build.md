@@ -20,4 +20,4 @@ Alternatively:
 * Use `mvn package` which outputs to /target
 * Add headlong as a project dependency
 
-Tests may take about 5 minutes to run. Test packages require junit and gson. Otherwise headlong has no dependencies. Size is ~108 KB as of 11/9/18
+Depends on gson. Tests should take one minute or less to run. Test packages require junit and gson. Size is ~119 KB as of 03/06/19.
