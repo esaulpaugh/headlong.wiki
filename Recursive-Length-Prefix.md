@@ -6,11 +6,11 @@ Example usage:
 
 ```java
 public Student(byte[] rlp) throws DecodeException {
-    SequenceIterator iter = RLP_STRICT.sequenceIterator(rlp);
+    RLPIterator iter = RLP_STRICT.sequenceIterator(rlp);
 
     this.name = iter.next().asString(UTF_8);
     this.gpa = iter.next().asFloat();
-    this.publicKey = iter.next().asBigInt();
+    this.publicKey = iter.next().data();
     this.balance = new BigDecimal(iter.next().asBigInt(), iter.next().asInt());
 }
 
@@ -39,7 +39,7 @@ public class StudentRLPAdapter implements RLPAdapter<Student> {
     @Override
     public Student decode(byte[] rlp, int index) throws DecodeException {
 
-        RLPList.Iterator iter = RLP_STRICT.listIterator(rlp, index);
+        RLPListIterator iter = RLP_STRICT.listIterator(rlp, index);
 
         return new Student(iter.next().asString(UTF_8),
                 iter.next().asFloat(),
