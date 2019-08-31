@@ -19,7 +19,7 @@ public Object[] toObjectArray() {
     return new Object[] {
             Strings.decode(name, UTF_8),
             FloatingPoint.toBytes(gpa),
-            publicKey.toByteArray(),
+            publicKey,
             balance.unscaledValue().toByteArray(),
             Integers.toBytes(balance.scale())
     };
@@ -64,7 +64,7 @@ public Student(byte[] rlp, int index) throws DecodeException {
     item = RLP_STRICT.wrap(rlp, item.endIndex);
     this.gpa = item.asFloat();
     item = RLP_STRICT.wrap(rlp, item.endIndex);
-    this.publicKey = item.asBigInt();
+    this.publicKey = item.asBytes();
     item = RLP_STRICT.wrap(rlp, item.endIndex);
     BigInteger intVal = item.asBigInt();
     item = RLP_STRICT.wrap(rlp, item.endIndex);
