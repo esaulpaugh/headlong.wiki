@@ -22,6 +22,7 @@ Alternatively:
 
 * Run `gradle build` or `gradle jar` which output to /build/libs
 * Use `mvn package` which outputs to /target
+* Execute ant all build-jar which outputs to /build/lib
 * Add headlong as a project dependency
 
 Depends on gson. Test packages require junit. Tests should take one minute or less to run. Size is ~115 KB as of 05/31/19.
