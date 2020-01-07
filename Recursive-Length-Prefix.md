@@ -6,7 +6,7 @@ Example usage:
 
 ```java
 public Student(byte[] rlp) throws DecodeException {
-    RLPIterator iter = RLP_STRICT.sequenceIterator(rlp);
+    Iterator<RLPItem> iter = RLP_STRICT.sequenceIterator(rlp);
 
     this.name = iter.next().asString(UTF_8);
     this.gpa = iter.next().asFloat();
@@ -39,7 +39,7 @@ public class StudentRLPAdapter implements RLPAdapter<Student> {
     @Override
     public Student decode(byte[] rlp, int index) throws DecodeException {
 
-        RLPListIterator iter = RLP_STRICT.listIterator(rlp, index);
+        Iterator<RLPItem> iter = RLP_STRICT.listIterator(rlp, index);
 
         return new Student(iter.next().asString(UTF_8),
                 iter.next().asFloat(),
