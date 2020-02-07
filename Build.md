@@ -7,14 +7,14 @@ Or...
 Clone the project and install to your local maven repository using `gradle publishToMavenLocal` or `mvn install`. Then you can use one of these:
 
 ```groovy
-implementation 'com.esaulpaugh:headlong:2.2.1-SNAPSHOT'
+implementation 'com.esaulpaugh:headlong:3.0.0-SNAPSHOT'
 ```
 
 ```xml
 <dependency>
     <groupId>com.esaulpaugh</groupId>
     <artifactId>headlong</artifactId>
-    <version>2.2.1-SNAPSHOT</version>
+    <version>3.0.0-SNAPSHOT</version>
 </dependency>
 ```
 
@@ -25,4 +25,4 @@ Alternatively:
 * Execute `ant all build-jar` which outputs to `/build/lib`
 * Add headlong as a project dependency
 
-Depends on gson. Test packages require junit. Tests should take one minute or less to run. Size is ~115 KB as of 05/31/19.
+Depends on gson and bouncycastle. Test packages require junit and spongycastle. Tests should take one minute or less to run. Size is ~116 KiB as of 02/07/20.
