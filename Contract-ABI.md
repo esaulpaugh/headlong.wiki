@@ -43,7 +43,7 @@ Decoding operates in STRICT MODE by default (may be made lenient by modifying co
 
 Before encoding, the output length is calculated so that a buffer of the correct length can be allocated. Encoding is done strictly left-to-right (no backtracking to insert offsets).
 
-During decode, dynamic element offsets are read but their values are not necessary to complete the process as decoding is done strictly left-to-right.
+During decode, dynamic element offsets are read but their values are not used (though they must be greater than zero) as decoding is done strictly left-to-right without allowing gaps.
 
 A limited number of reflective calls are used to support the decoding of multidimensional arrays whose types are known only at runtime.
 
