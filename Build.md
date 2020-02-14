@@ -25,4 +25,4 @@ Alternatively:
 * Execute `ant all build-jar` which outputs to `/build/lib`
 * Add headlong as a project dependency
 
-Depends on gson and bouncycastle. Test packages require junit and spongycastle. Tests should take one minute or less to run. Size is ~116 KiB as of 02/07/20.
+Optional dependencies are gson and bouncycastle. Test packages require junit and spongycastle. Tests should take less than one minute to run. Jar size is ~116 KiB as of 02/14/20.
