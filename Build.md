@@ -7,14 +7,14 @@ Or...
 Clone the project and install to your local maven repository using `gradle publishToMavenLocal` or `mvn install`. Then you can use one of these:
 
 ```groovy
-implementation 'com.esaulpaugh:headlong:3.0.0-SNAPSHOT'
+implementation 'com.esaulpaugh:headlong:3.0.1-SNAPSHOT'
 ```
 
 ```xml
 <dependency>
     <groupId>com.esaulpaugh</groupId>
     <artifactId>headlong</artifactId>
-    <version>3.0.0-SNAPSHOT</version>
+    <version>3.0.1-SNAPSHOT</version>
 </dependency>
 ```
 
@@ -25,12 +25,22 @@ Alternatively:
 * Execute `ant all build-jar` which outputs to `/build/lib`
 * Add headlong as a project dependency
 
-Example `headlong.properties` file for ant (place in project root):
+Example `headlong.properties` files for ant (place in project root):
+
+Linux:
+
+```
+path.variable.maven_repository=/home/evo/.m2/repository
+jdk.home.11=/usr/lib/jvm/java-11-openjdk-amd64
+project.version=3.0.1-SNAPSHOT
+```
+
+Windows:
 
 ```
 path.variable.maven_repository=C\:\\Users\\Evo\\.m2\\repository
 jdk.home.11=C:\\Program Files\\Java\\jdk-11.0.4
-project.version=3.0.0-SNAPSHOT
+project.version=3.0.1-SNAPSHOT
 ```
 
 Optional dependencies are gson and bouncycastle. Test packages require junit and spongycastle. Tests should take less than one minute to run. Jar size is ~116 KiB as of 02/14/20.
