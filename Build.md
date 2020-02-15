@@ -29,6 +29,7 @@ Example `headlong.properties` file for ant (place in project root):
 
 ```
 idea.home=C:\\Users\\Evo\\Desktop\\ideaIC-2019.1.3-jbr11.win
+path.variable.maven_repository=C\:\\Users\\Evo\\.m2\\repository
 jdk.home.11=C:\\Program Files\\Java\\jdk-11.0.4
 project.version=3.0.0-SNAPSHOT
 ```
