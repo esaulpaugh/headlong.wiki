@@ -45,4 +45,4 @@ project.name=headlong
 project.version=3.2.0-SNAPSHOT
 ```
 
-Optional dependencies are gson and bouncycastle. Test packages require junit and spongycastle. Tests should take less than one minute to run. Jar size is ~120 KiB as of 02/20/20.
+Optional dependencies are gson and bouncycastle. Test packages require junit. Tests should take less than one minute to run. Jar size is ~120 KiB as of 02/20/20.
