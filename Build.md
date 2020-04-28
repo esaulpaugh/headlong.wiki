@@ -31,7 +31,7 @@ Linux:
 
 ```
 path.variable.maven_repository=/home/evo/.m2/repository
-jdk.home.11=/usr/lib/jvm/java-11-openjdk-amd64
+jdk.home=/usr/lib/jvm/java-11-openjdk-amd64
 project.name=headlong
 project.version=3.2.0-SNAPSHOT
 ```
@@ -40,7 +40,7 @@ Windows:
 
 ```
 path.variable.maven_repository=C\:\\Users\\Evo\\.m2\\repository
-jdk.home.11=C\:/Program Files/Java/jdk-11.0.6
+jdk.home=C\:/Program Files/Java/jdk-11.0.6
 project.name=headlong
 project.version=3.2.0-SNAPSHOT
 ```
