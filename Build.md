@@ -25,7 +25,7 @@ Alternatively:
 * Execute `ant all build-jar` which outputs to `/build/lib`
 * Add headlong as a project dependency
 
-Example `headlong.properties` files for ant (place in project root):
+Example `headlong.properties` file for ant (place in project root):
 
 Linux:
 
