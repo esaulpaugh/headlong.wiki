@@ -88,12 +88,12 @@ byte[] rlp = FastHex.decode("8363617420c2c00900");
 String notation = Notation.forEncoding(rlp).toString();
 System.out.println(notation);
 /*
-    (
-      "636174",
-      "20",
-      { {  }, "09" },
-      ""
-    )
+(
+  '636174',
+  '20',
+  [ [  ], '09' ],
+  '00'
+)
 */
 List<Object> rlpObjects = NotationParser.parse(notation);
 byte[] rlp2 = RLPEncoder.encodeSequentially(rlpObjects);
