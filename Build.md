@@ -18,14 +18,16 @@ implementation 'com.esaulpaugh:headlong:3.6.2-SNAPSHOT'
 </dependency>
 ```
 
-Alternatively:
+#### Alternatively...
 
 * Run `gradle build` or `gradle jar` which output to `/build/libs`
 * Use `mvn package` which outputs to `/target`
 * Execute `ant all build-jar` which outputs to `/build/lib`
 * Add headlong as a project dependency
 
-Example `headlong.properties` file for ant (place in project root):
+#### If using Apache Ant...
+
+Example `headlong.properties` file (place in project root):
 
 Linux:
 
