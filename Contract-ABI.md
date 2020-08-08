@@ -41,7 +41,7 @@ MonteCarloTest is basically a fuzzer that generates a random function signature,
 
 Since version 3.7.0, decoding does NOT operate in STRICT MODE. See https://github.com/ethereum/solidity/commit/3d1ca07e9b4b42355aa9be5db5c00048607986d1).
 
-When decoding, arrays are artifically limited to size of 2^17 - 1.
+When decoding, arrays are artificially limited to size of 2^17 - 1.
 
 Before encoding, the output length is calculated so that a buffer of the correct length can be allocated. Encoding is done strictly left-to-right (no backtracking to insert offsets).
 
