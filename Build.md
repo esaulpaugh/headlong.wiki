@@ -7,14 +7,14 @@ Or...
 Clone the project and install to your local maven repository using `gradle publishToMavenLocal` or `mvn install`. Then you can use one of these:
 
 ```groovy
-implementation 'com.esaulpaugh:headlong:5.3.1-SNAPSHOT'
+implementation 'com.esaulpaugh:headlong:5.4.1-SNAPSHOT'
 ```
 
 ```xml
 <dependency>
     <groupId>com.esaulpaugh</groupId>
     <artifactId>headlong</artifactId>
-    <version>5.3.1-SNAPSHOT</version>
+    <version>5.4.1-SNAPSHOT</version>
 </dependency>
 ```
 
@@ -35,7 +35,7 @@ Linux:
 path.variable.maven_repository=/home/evo/.m2/repository
 jdk.home=/usr/lib/jvm/java-11-openjdk-amd64
 project.name=headlong
-project.version=5.3.1-SNAPSHOT
+project.version=5.4.1-SNAPSHOT
 ```
 
 Windows:
@@ -44,7 +44,7 @@ Windows:
 path.variable.maven_repository=C\:\\Users\\Evo\\.m2\\repository
 jdk.home=C\:/Program Files/Java/jdk-11.0.10
 project.name=headlong
-project.version=5.3.1-SNAPSHOT
+project.version=5.4.1-SNAPSHOT
 ```
 
-Optional dependencies are gson and bouncycastle. Test packages require junit. Tests should take less than one minute to run. Jar size is ~116 KiB.
+Optional dependent on gson. Test packages require junit. Tests should take less than one minute to run. Jar size is ~116 KiB.
