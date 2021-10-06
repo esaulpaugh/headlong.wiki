@@ -1,5 +1,6 @@
 You may verify the artifacts on Maven Central with my public key:
 
+```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
 mQENBFxH8QMBCADYL3yUozFs4jWSEpD3WDlvmVtwo0mu2AY4i4+IF679Zk7iDB+Q
@@ -31,3 +32,4 @@ f2m9l/cy8v/nuu1GvPADe5KqKlAUOszvFbc7mT93scRfSrXwoG9+TfJa/R588TXL
 lw==
 =I9lv
 -----END PGP PUBLIC KEY BLOCK-----
+```
