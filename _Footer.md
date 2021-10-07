@@ -1,4 +1,4 @@
-You may verify the artifacts on Maven Central with my public key:
+You may verify the artifacts on Maven Central with my public key (fingerprint `D2EA 6BCD 43B3 663C DF62  22C1 35AE 09FD 38F0 CFAE`):
 
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
