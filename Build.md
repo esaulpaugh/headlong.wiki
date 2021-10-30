@@ -47,4 +47,4 @@ project.name=headlong
 project.version=5.4.2-SNAPSHOT
 ```
 
-Optional dependent on gson. Test packages require junit. Tests should take less than one minute to run. Jar size is ~116 KiB.
+Some APIs require gson. Test packages require junit. Tests should take less than one minute to run. Jar size is ~116 KiB.
