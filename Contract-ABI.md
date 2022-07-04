@@ -53,4 +53,8 @@ Refer to https://github.com/esaulpaugh/headlong/wiki/Build
 
 ### Miscellaneous
 
-See also the example app https://github.com/esaulpaugh/headlong-android
+#### See Also
+
+https://github.com/esaulpaugh/headlong-cli
+
+https://github.com/esaulpaugh/headlong-android
