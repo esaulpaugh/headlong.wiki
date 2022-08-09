@@ -42,7 +42,7 @@ Windows:
 
 ```
 path.variable.maven_repository=C\:\\Users\\Evo\\.m2\\repository
-jdk.home=C\:/Program Files/Java/jdk-17.0.3
+jdk.home=C\:/Program Files/Java/jdk-17.0.4
 project.name=headlong
 project.version=8.0.0-SNAPSHOT
 ```
