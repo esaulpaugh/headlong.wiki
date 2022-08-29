@@ -18,7 +18,7 @@ ByteBuffer two = f.encodeCallWithArgs(69L, true);
 
 System.out.println(Function.formatCall(one.array())); // a multi-line hex representation
 
-Tuple decoded = f.decodeCall((ByteBuffer) two.flip());
+Tuple decoded = f.decodeCall(two);
 
 System.out.println(decoded.equals(args));
 ```
