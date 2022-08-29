@@ -39,7 +39,7 @@ MonteCarloTest is basically a fuzzer that generates a random function signature,
 
 ### Implementation Details
 
-Since version 3.7.0, decoding does NOT operate in STRICT MODE. See https://github.com/ethereum/solidity/commit/3d1ca07e9b4b42355aa9be5db5c00048607986d1).
+Since version 3.7.0, decoding does NOT operate in STRICT MODE. See https://github.com/ethereum/solidity/commit/3d1ca07e9b4b42355aa9be5db5c00048607986d1
 
 When decoding, arrays are artificially limited to size of 2<sup>19</sup> - 1.
 
