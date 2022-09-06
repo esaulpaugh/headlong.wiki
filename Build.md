@@ -7,14 +7,14 @@ Or...
 Clone the project and install to your local maven repository using `gradle publishToMavenLocal` or `mvn install`. Then you can use one of these:
 
 ```kotlin
-implementation("com.esaulpaugh:headlong:8.1.0-SNAPSHOT")
+implementation("com.esaulpaugh:headlong:9.0.0-SNAPSHOT")
 ```
 
 ```xml
 <dependency>
     <groupId>com.esaulpaugh</groupId>
     <artifactId>headlong</artifactId>
-    <version>8.1.0-SNAPSHOT</version>
+    <version>9.0.0-SNAPSHOT</version>
 </dependency>
 ```
 
@@ -35,7 +35,7 @@ Linux:
 path.variable.maven_repository=/home/evo/.m2/repository
 jdk.home=/usr/lib/jvm/java-11-openjdk-amd64
 project.name=headlong
-project.version=8.1.0-SNAPSHOT
+project.version=9.0.0-SNAPSHOT
 ```
 
 Windows:
@@ -44,7 +44,7 @@ Windows:
 path.variable.maven_repository=C\:\\Users\\Evo\\.m2\\repository
 jdk.home=C\:/Program Files/Java/jdk-17.0.4
 project.name=headlong
-project.version=8.1.0-SNAPSHOT
+project.version=9.0.0-SNAPSHOT
 ```
 
 Some APIs require gson. Test packages require junit. Tests should take less than one minute to run. Jar size is ~120 KiB.
