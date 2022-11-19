@@ -25,26 +25,4 @@ implementation("com.esaulpaugh:headlong:9.0.0-SNAPSHOT")
 * Execute `ant all build-jar` which outputs to `/build/lib`
 * Add headlong as a project dependency
 
-#### If using Apache Ant...
-
-Example `headlong.properties` file (place in project root):
-
-Linux:
-
-```
-path.variable.maven_repository=/home/evo/.m2/repository
-jdk.home=/usr/lib/jvm/java-11-openjdk-amd64
-project.name=headlong
-project.version=9.0.0-SNAPSHOT
-```
-
-Windows:
-
-```
-path.variable.maven_repository=C\:\\Users\\Evo\\.m2\\repository
-jdk.home=C\:/Program Files/Java/jdk-17.0.4
-project.name=headlong
-project.version=9.0.0-SNAPSHOT
-```
-
 Some APIs require gson. Test packages require junit. Tests should take less than one minute to run. Jar size is ~120 KiB.
