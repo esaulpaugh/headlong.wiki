@@ -7,14 +7,14 @@ Or...
 Clone the project and install to your local maven repository using `gradle publishToMavenLocal` or `mvn install`. Then you can use one of these:
 
 ```kotlin
-implementation("com.esaulpaugh:headlong:9.2.1-SNAPSHOT")
+implementation("com.esaulpaugh:headlong:9.3.1-SNAPSHOT")
 ```
 
 ```xml
 <dependency>
     <groupId>com.esaulpaugh</groupId>
     <artifactId>headlong</artifactId>
-    <version>9.2.1-SNAPSHOT</version>
+    <version>9.3.1-SNAPSHOT</version>
 </dependency>
 ```
 
