@@ -4,7 +4,7 @@
 
 Canonicalizes and parses function signatures, encodes and decodes contract ABI calls. Offers detailed error messages for illegal signature syntax and non-matching arguments.
 
-Supports Java types of `Integer`, `int[]`, `Long`, `long[]`, `BigInteger`, `BigDecimal`, `Boolean`, `boolean[]`, `String`, `byte[]`, a custom `Tuple` type, and arrays of any of these. Arrays can have up to 255 dimensions (max allowed by the JVM) and tuples can be arbitrarily nested.
+Supports Java types of `Integer`, `int[]`, `Long`, `long[]`, `BigInteger`, `BigDecimal`, `Boolean`, `boolean[]`, `String`, `byte[]`, a custom `Address` type, a custom `Tuple` type, and arrays of any of these. Arrays can have up to 255 dimensions (max allowed by the JVM) and tuples can be arbitrarily nested.
 
 ### Usage
 
