@@ -27,7 +27,7 @@ public Object[] toObjectArray() {
 
 @Override
 public byte[] toRLP() {
-    return RLPEncoder.encodeSequentially(toObjectArray());
+    return RLPEncoder.sequence(toObjectArray());
 }
 ```
 
@@ -50,7 +50,7 @@ public class StudentRLPAdapter implements RLPAdapter<Student> {
 
     @Override
     public byte[] encode(Student student) {
-        return RLPEncoder.encodeAsList(student.toObjectArray());
+        return RLPEncoder.list(student.toObjectArray());
     }
 }
 ```
@@ -73,7 +73,7 @@ public Student(byte[] rlp, int index) throws DecodeException {
     
 @Override
 public byte[] toRLP() {
-    return RLPEncoder.encodeSequentially(toObjectArray());
+    return RLPEncoder.sequence(toObjectArray());
 }
 ```
 
