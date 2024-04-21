@@ -30,7 +30,7 @@ Tuple values = Tuple.of(-1, new byte[] { 0x42 }, 0x2424, "Hello, world!");
 
 tupleType.validate(values);
 
-byte[] packed = tupleType.encodePacked(values);
+byte[] packed = tupleType.encodePacked(values).array();
 ```
 
 ### Tests
