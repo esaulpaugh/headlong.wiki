@@ -96,7 +96,7 @@ System.out.println(notation);
 )
 */
 List<Object> rlpObjects = NotationParser.parse(notation);
-byte[] rlp2 = RLPEncoder.encodeSequentially(rlpObjects);
+byte[] rlp2 = RLPEncoder.sequence(rlpObjects);
 System.out.println(FastHex.encodeToString(rlp2)); // "8363617420c2c00900"
 ```
 
