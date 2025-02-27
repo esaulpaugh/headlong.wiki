@@ -24,7 +24,7 @@ System.out.println(decoded.equals(args));
 ```
 
 ```java
-TupleType tupleType = TupleType.parse("(int8,bytes1,uint16,string)");
+TupleType<Tuple> tupleType = TupleType.parse("(int8,bytes1,uint16,string)");
 
 Tuple values = Tuple.of(-1, new byte[] { 0x42 }, 0x2424, "Hello, world!");
 
