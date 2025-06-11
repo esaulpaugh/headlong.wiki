@@ -7,14 +7,14 @@ Or...
 Clone the project and install to your local maven repository using `gradle publishToMavenLocal` or `mvn install`. Then you can use one of these:
 
 ```kotlin
-implementation("com.esaulpaugh:headlong:13.2.3-SNAPSHOT")
+implementation("com.esaulpaugh:headlong:13.3.0-SNAPSHOT")
 ```
 
 ```xml
 <dependency>
     <groupId>com.esaulpaugh</groupId>
     <artifactId>headlong</artifactId>
-    <version>13.2.3-SNAPSHOT</version>
+    <version>13.3.0-SNAPSHOT</version>
 </dependency>
 ```
 
@@ -25,4 +25,4 @@ implementation("com.esaulpaugh:headlong:13.2.3-SNAPSHOT")
 * Execute `ant all build-jar` which outputs to `/build/lib`
 * Add headlong as a project dependency
 
-Some APIs require gson. Test packages require junit. Tests should take less than one minute to run. Jar size is ~132 KiB.
+Some APIs require gson. Test packages require junit. Tests should take less than one minute to run. Jar size is ~136 KiB.
