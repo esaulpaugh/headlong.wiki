@@ -22,7 +22,7 @@ implementation("com.esaulpaugh:headlong:13.3.0-SNAPSHOT")
 
 * Run `gradle build` or `gradle jar` which output to `/build/libs`
 * Use `mvn package` which outputs to `/target`
-* Execute `ant all build-jar` which outputs to `/build/lib`
+* Execute `ant all` (optionally with `"-Dgradle-cache=true"`) which outputs to `build/lib`
 * Add headlong as a project dependency
 
 Some APIs require gson. Test packages require junit. Tests should take less than one minute to run. Jar size is ~136 KiB.
