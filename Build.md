@@ -2,6 +2,8 @@
 
 Now available in maven central.
 
+Reproducible build instructions: https://github.com/esaulpaugh/headlong/discussions/77
+
 Or...
 
 Clone the project and install to your local maven repository using `gradle publishToMavenLocal` or `mvn install`. Then you can use one of these:
